@@ -1,0 +1,13 @@
+name: Leak Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  leak-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan tracked files for secrets, local paths, and forbidden files
+        run: python3 -I scripts/check_leaks.py --all
