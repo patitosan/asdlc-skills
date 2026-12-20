@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Diagram"
+  short_description: "Build interactive offline software architecture diagrams"
+  default_prompt: "Use $architecture-diagram to map this system in one offline HTML file, distinguish current and planned components, and verify the result."
